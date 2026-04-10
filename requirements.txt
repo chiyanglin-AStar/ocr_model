@@ -1,0 +1,27 @@
+# Ollama OCR 專案依賴套件
+# 安裝方式：pip install -r requirements.txt
+
+# Ollama Python SDK — 與本地 Ollama 服務溝通
+ollama>=0.4.0
+
+# HTTP 請求（REST API 方式呼叫 Ollama）
+requests>=2.31.0
+
+# 圖片處理（縮放、格式轉換、前處理）
+Pillow>=10.0.0
+
+# PDF 轉圖片（批次 PDF OCR 時使用）
+pdf2image>=1.17.0
+
+# Base64 編碼（Python 內建，無需額外安裝，列出供參考）
+# base64  # built-in
+
+# tkinter GUI（Python 內建，部分 Linux 需額外安裝）
+# Ubuntu/Debian: sudo apt install python3-tk
+# macOS/Windows: 已內建於標準 Python 安裝
+
+# 路徑處理（Python 內建）
+# pathlib  # built-in
+
+# 型別提示（Python 3.8+ 內建）
+# typing  # built-in

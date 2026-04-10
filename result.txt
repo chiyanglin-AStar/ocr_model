@@ -1,0 +1,87 @@
+
+=== 純文字 模式 ===
+研究筆記：OCR 模型公式辨認 (多學科)
+
+1. 數學公式
+$\int_{0}^{\infty} e^{-x^{2}} dx = \frac{\sqrt{\pi}}{2}, \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n^{2}} = \frac{\pi^{2}}{12}$
+$\frac{\partial^{2} u}{\partial t^{2}} = c^{2} \nabla^{2} u, (-1, \gamma \in \gamma(+ \chi^{3})$
+$\lim_{x \to a} \left( \frac{\sin(f(x)) \cdot \sqrt{g(x)^{2} + h(x)}}{2\alpha + \beta^{3}} \right)^{\gamma}$
+
+2. 物理公式
+$F = ma, \vec{F}_{\text{net}} = \frac{d\vec{p}}{dt} = ma$
+$\nabla \cdot \vec{E} = \frac{\rho}{\varepsilon_{0}}, \nabla \times \vec{E} = -\frac{\partial B}{\partial t}$
+$\nabla \times \vec{B} = 0, \nabla \times \vec{B} = \mu_{0} (\vec{J} + \varepsilon_{0} \frac{\partial E}{\partial t})$
+$-\frac{\hbar^{2}}{2m} \nabla^{2} \Psi + V(\vec{r}, t) \Psi = i \hbar \frac{\partial \Psi}{\partial t}$
+
+3. 化學式
+結構式：$C_{6}H_{6}$
+$H_{2}O$
+$H_{2}SO_{4}$, NaOH
+化學反應：
+$2H_{2} + O_{2} \rightarrow 2H_{2}O$
+$Fe(OH)_{3} + 3HCl \rightarrow FeCl_{3} + 3H_{2}O$
+$2H_{2}O \xrightarrow{MnO_{2}} 2H_{2}O + O_{2}\uparrow$
+$C_{6}H_{12}O_{6} + 6O_{2} \xrightarrow{\text{酶}} 6CO_{2} + 6H_{2}O + \text{能量}$
+$C_{2}H_{5}OH + O_{2} \rightarrow CH_{3}COOH + H_{2}O$
+
+=== 表格 模式 ===
+<table border="1"><tr><td colspan="2">研究筆記：OCR模型公式辨認(多學科)</td></tr><tr><td colspan="2">1.數學公式</td></tr><tr><td colspan="2">$\int_{0}^{\infty}e^{-x^{2}}dx=\frac{\sqrt{\pi}}{2},\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^{2}}=\frac{\pi^{2}}{12}$
+$\frac{\partial^{2}u}{\partial t^{2}}=c^{2}\nabla^{2}u，(-1,\gamma\in(1+\chi^{3})$
+$\lim_{x\rightarrow a}\left(\frac{\sin(f(x))\cdot\sqrt{g(x)^{2}+h(x)}}{2\alpha+\beta^{3}}\right)^{\gamma}$
+2.物理公式
+$F=ma，\vec{F}_{net}=\frac{d\vec{p}}{dt}=ma$
+$\nabla\cdot\vec{E}=\frac{\rho}{\varepsilon_{0}},\nabla\times\vec{E}=-\frac{\partial B}{\partial t}$
+$\nabla\times\vec{B}=0，\nabla\times\vec{B}=\mu_{0}(\vec{J}+\varepsilon_{0}\frac{\partial E}{\partial t})$
+$- \frac{\hbar^{2}}{2m}\nabla^{2}\Psi+V(\vec{r},t)\Psi=i\hbar\frac{\partial\Psi}{\partial t}$
+$\theta_{c}(=v,t,x,a)$</td></tr><tr><td colspan="2">2.物理公式
+$F=ma，\vec{F}_{net}=\frac{d\vec{p}}{dt}=ma$
+$\nabla\cdot\vec{E}=\frac{\rho}{\varepsilon_{0}},\nabla\times\vec{E}=-\frac{\partial B}{\partial t}$
+$\nabla\times\vec{B}=0，\nabla\times\vec{B}=\mu_{0}(\vec{J}+\varepsilon_{0}\frac{\partial E}{\partial t})$
+$- \frac{\hbar^{2}}{2m}\nabla^{2}\Psi+V(\vec{r},t)\Psi=i\hbar\frac{\partial\Psi}{\partial t}$
+3.化學式
+結構式：
+$C_{6}H_{6}$
+$H_{2}O$
+化學反應：
+$2H_{2}+O_{2}\rightarrow2H_{2}O$
+$Fe(OH)_{3}+3HCl\rightarrowFeCl_{3}+3H_{2}O$
+$2H_{2}O_{2}\xrightarrow{MnO_{2}}2H_{2}O+O_{2}\uparrow$
+$C_{6}H_{12}O_{6}+6O_{2}\xrightarrow{\text{酶}}6CO_{2}+6H_{2}O+能量$
+$C_{2}H_{5}OH+O_{2}\rightarrowCH_{3}COOH+H_{2}O$</td></tr></table>
+
+=== Markdown 模式 ===
+## 研究筆記：OCR 模型公式辨認 (多學科)
+
+### 1. 數學公式
+
+$$\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}, \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n^2} = \frac{\pi^2}{12}$$
+
+$$\frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u, \quad (-1, \gamma \in \gamma(+ \chi^3))$$
+
+$$\lim_{x \to a} \left( \frac{\sin(f(x)) \cdot \sqrt{g(x)^2 + h(x)}}{2\alpha + \beta^3} \right)^\gamma$$
+
+### 2. 物理公式
+
+$$F = ma, \vec{F}_{\text{net}} = \frac{d\vec{p}}{dt} = ma$$
+
+$$\nabla \cdot \vec{E} = \frac{\rho}{\varepsilon_0}, \nabla \times \vec{E} = -\frac{\partial B}{\partial t}$$
+
+$$\nabla \times \vec{B} = 0, \nabla \times \vec{B} = \mu_0 (\vec{J} + \varepsilon_0 \frac{\partial E}{\partial t})$$
+
+$$-\frac{\hbar^2}{2m} \nabla^2 \Psi + V(\vec{r}, t) \Psi = i\hbar \frac{\partial \Psi}{\partial t}$$
+
+### 3. 化學式結構式：
+
+$$\text{C}_6\text{H}_6 \quad \text{H}_2\text{O}$$
+
+化學反應：
+
+$$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
+
+$$\text{Fe(OH)}_3 + 3\text{HCl} \rightarrow \text{FeCl}_3 + 3\text{H}_2\text{O}$$
+
+$$2\text{H}_2\text{O}_2 \xrightarrow[\text{MnO}_2]{\text{2H}_2\text{O}} \text{2H}_2\text{O} + \text{O}_2\uparrow$$
+
+$$\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \xrightarrow[\text{酶}]{\text{6CO}_2} \text{6H}_2\text{O} + \text{能量}$$
+
+$$\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \rightarrow \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$

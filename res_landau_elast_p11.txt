@@ -1,0 +1,22 @@
+§1. The strain tensor
+
+The mechanics of solid bodies, regarded as continuous media, forms the content of the theory of elasticity.†
+
+Under the action of applied forces, solid bodies exhibit deformation to some extent, i.e. they change in shape and volume. The deformation of a body is described mathematically in the following way. The position of any point in the body is defined by its radius vector $r$ (with components $x_1 = x$, $x_2 = y$, $x_3 = z$) in some co-ordinate system. When the body is deformed, every point in it is in general displaced. Let us consider some particular point; let its radius vector before the deformation be $r$, and after the deformation have a different value $r'$ (with components $x'_i$). The displacement of this point due to the deformation is then given by the vector $r' - r$, which we shall denote by $u$:
+
+$$u_i = x'_i - x_i.$$  
+
+(1.1)
+
+The vector $u$ is called the displacement vector. The co-ordinates $x'_i$ of the displaced point are, of course, functions of the co-ordinates $x_i$ of the point before displacement. The displacement vector $u_i$ is therefore also a function of the co-ordinates $x_i$. If the vector $u$ is given as a function of $x_i$, the deformation of the body is entirely determined.
+
+When a body is deformed, the distances between its points change. Let us consider two points very close together. If the radius vector joining them before the deformation is $dx'_i$, the radius vector joining the same two points in the deformed body is $dx'_i = dx_i + du_i$. The distance between the points is $dl = \sqrt{(dx'_i)^2 + dx'_2^2 + dx'_3^2}$ before the deformation, and the deformation, and $dl' = \sqrt{(dx'_i)^2 + dx'_2^2 + dx'_3^2}$ after it. Using the general summation rule,‡ we can write $dl^2 = dx'_i^2$, $dl'^2 = dx'_i^2 = (dx_i + du_i)^2$. Substituting $du_i = (\partial u_i / \partial k) dx_k$, we can write
+
+$$dl'^2 = dl^2 + 2 \frac{\partial u_i}{\partial k} dx_i dx_k + \frac{\partial u_i}{\partial k} \frac{\partial u_i}{\partial l} dx_k dx_k.$$
+
+Since the summation is taken over both suffixes $i$ and $k$ in the second term on the right, we can put $(\partial u_i / \partial k) dx_i dx_k = (\partial u_k / \partial x_i) dx_i dx_k$. In the third
+
+† The basic equations of elasticity theory were established in the 1820's by CAUCHY and by POISSON.
+‡ In accordance with the usual rule, we omit the sign of summation over vector and tensor suffixes.
+
+Summation over the values 1, 2, 3 is understood with respect to all suffixes which appear twice in a given term.

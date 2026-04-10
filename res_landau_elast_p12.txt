@@ -1,0 +1,37 @@
+term, we interchange the suffixes $i$ and $l$. Then $dl'^2$ takes the final form
+
+$$dl'^2 = dl^2 + 2u_{ik} dx_i dx_k,$$
+
+(1.2)
+
+where the tensor $u_{ik}$ is defined as
+
+$$u_{ik} = \frac{1}{2} \left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} + \frac{\partial u_l}{\partial x_i} - \frac{\partial u_k}{\partial x_k} \right).$$
+
+(1.3)
+
+These expressions give the change in an element of length when the body is deformed.
+
+The tensor $u_{ik}$ is called the strain tensor. We see from its definition that it is symmetrical, i.e.
+
+$$u_{ik} = u_{ki}.$$
+
+(1.4)
+
+This result has been obtained by writing the term $2(\partial u_i / \partial x_k) dx_i dx_k$ in $dl'^2$ in the explicitly symmetrical form
+
+$$\left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} \right) dx_i dx_k.$$
+
+Like any symmetrical tensor, $u_{ik}$ can be diagonalised at any given point. This means that, at any given point, we can choose co-ordinate axes (the principal axes of the tensor) in such a way that only the diagonal components $u_{11}, u_{22}, u_{33}$ of the tensor $u_{ik}$ are different from zero. These components, the principal values of the strain tensor, will be denoted by $u^{(1)}, u^{(2)}, u^{(3)}$. It should be remembered, of course, that, if the tensor $u_{ik}$ is diagonalised at any point in the body, it will not in general be diagonal at any other point.
+
+If the strain tensor is diagonalised at a given point, the element of length (1.2) near it becomes
+
+$$dl'^2 = \left( \delta_{ik} + 2u_{ik} \right) dx_i dx_k$$
+
+$$= (1 + 2u^{(1)}) dx_i^2 + (1 + 2u^{(2)}) dx_i^2 + (1 + 2u^{(3)}) dx_i^2.$$
+
+We see that the expression is the sum of three independent terms. This means that the strain in any volume element may be regarded as composed of independent strains in three mutually perpendicular directions, namely those of the principal axes of the strain tensor. Each of these strains is a simple extension (or compression) in the corresponding direction: the length $dx_i$ along the first principal axis becomes $dx'_1 = \sqrt{1 + 2u^{(1)}} dx_i$, and similarly for the other two axes. The quantity $\sqrt{1 + 2u^{(1)}} - 1$ is consequently equal to the relative extension $(dx'_i - dx_i)/dx_i$ along the $i$th principal axis.
+
+In almost all cases occurring in practice, the strains are small. This means that the change in any distance in the body is small compared with the distance itself. In other words, the relative extensions are small compared with unity. In what follows we shall suppose that all strains are small.
+
+If a body is subjected to a small deformation, all the components of the strain tensor are small, since they give, as we have seen, the relative changes in lengths in the body. The displacement vector $u_i$, however, may sometimes be large, even for small strains. For example, let us consider a long thin rod. Even for a large deflection, in which the ends of the rod move
